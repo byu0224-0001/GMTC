@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T00:35:00.117307+09:00",
+  "generatedAt": "2026-12-16T18:34:27.071900+09:00",
   "windowHours": 24,
-  "count": 1,
+  "count": 0,
   "failedFeeds": [
     {
       "source": "BLS",
@@ -19,27 +19,5 @@
       "error": "<urlopen error [Errno -2] Name or service not known>"
     }
   ],
-  "candidates": [
-    {
-      "id": "c1",
-      "title": "ECB selects design for new euro banknotes",
-      "source": "ECB",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-      "publishedAt": "2026-12-14T16:40:00+00:00",
-      "matchedTermIds": [
-        "유럽연합-eu",
-        "유럽중앙은행-ecb",
-        "은행인수어음-ba",
-        "전환사채-cb"
-      ],
-      "termIds": [
-        "유럽연합-eu",
-        "유럽중앙은행-ecb",
-        "은행인수어음-ba",
-        "전환사채-cb"
-      ],
-      "score": 12,
-      "fitness": "높음"
-    }
-  ]
+  "candidates": []
 }
